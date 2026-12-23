@@ -1,4 +1,11 @@
-# Editorial Changes in First-Person Forms in EFL Essays Across Three East Asian Groups
+# How editing changes first-person frequencies and prompt comparisons in EFL essays
+
+The `scripts` directory contains the original analysis scripts.
+
+The `IJLCR_v3_code` directory contains the complete analysis
+pipeline for the revised manuscript, including supplementary
+analyses, robustness checks, prompt-specific decomposition,
+and figure generation.
 
 Python analysis scripts for 240 original and edited essay pairs from 120 writers in ICNALE Edited Essays 3.1. The analysis tracks changes in counts of ten first-person forms. These are surface forms, not validated discourse-function labels.
 
